@@ -16,7 +16,8 @@ Verás una ventana de CMD <img width="1108" height="622" alt="image" src="https:
 
 Abre "luno.html" y ve a la sección del satelite <img width="1952" height="953" alt="image" src="https://github.com/user-attachments/assets/503f2384-bf23-49d9-95c0-f172d8fe7197" />
 
-Selecciona la guía <img width="420" height="424" alt="image" src="https://github.com/user-attachments/assets/66424885-6c3d-4559-ae33-52f86a4262f5" />
+Selecciona la guía <img width="416" height="428" alt="image" src="https://github.com/user-attachments/assets/c670d8f3-009b-4753-8e29-fa7167a66697" />
+
 
 Haz click a "copiar código del servidor" <img width="660" height="682" alt="image" src="https://github.com/user-attachments/assets/b4429daa-7be3-4e8e-bb95-7c8410ff7bd6" />
 
