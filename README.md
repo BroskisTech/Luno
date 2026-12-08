@@ -28,3 +28,17 @@ Se deberia empezar a ejecutar un monton de codigo <img width="1108" height="624"
 Si se queda atascado en esta pagina, solo presiona "enter" <img width="1114" height="628" alt="image" src="https://github.com/user-attachments/assets/04803285-4502-4e8e-bd9b-fa3814377c19" />
 
 Se debería ver esto (Broskios es el nombre de un desarrollador, deberia aparecer el nombre de usuario de quien se conecte a Luno conectado a tu servidor)
+
+Usuario:
+
+Acepta la invitación de Tailscale.
+
+Cuando el HOST haya terminado la configuración, abre "luno.html"
+
+Crea tu usuario, haz click en "añadir amigo" <img width="514" height="456" alt="image" src="https://github.com/user-attachments/assets/9d3bc760-7f21-4ff9-b276-3276eb121ef1" />
+
+Pon el Codigo de usuario (LN-XXXXXX) De La persona y enviale la solicitud dandole click a "enviar solicitud" <img width="426" height="346" alt="image" src="https://github.com/user-attachments/assets/1ac31a08-0929-4c5b-af55-afc23478d8e0" />
+
+La otra persona acepta tu solicitud.
+
+Listo! ya tienes Luno configurado como usuario!
