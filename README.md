@@ -19,7 +19,8 @@ Abre "luno.html" y ve a la sección del satelite <img width="1952" height="953" 
 Selecciona la guía <img width="416" height="428" alt="image" src="https://github.com/user-attachments/assets/c670d8f3-009b-4753-8e29-fa7167a66697" />
 
 
-Haz click a "copiar código del servidor" <img width="660" height="682" alt="image" src="https://github.com/user-attachments/assets/b4429daa-7be3-4e8e-bb95-7c8410ff7bd6" />
+Haz click a "copiar código del servidor" <img width="654" height="670" alt="image" src="https://github.com/user-attachments/assets/3c00c3ef-6a44-472d-bf1c-8afbef24ceea" />
+
 
 Pega ese codigo en Node.js, puede aparecer esto: <img width="1100" height="624" alt="image" src="https://github.com/user-attachments/assets/81480a98-e02b-47dc-80d1-08dd949812ec" />
 Si aparece, dale a "pegar de todas formas"
