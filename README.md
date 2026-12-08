@@ -29,7 +29,8 @@ Se deberia empezar a ejecutar un monton de codigo <img width="1108" height="624"
 
 Si se queda atascado en esta pagina, solo presiona "enter" <img width="1114" height="628" alt="image" src="https://github.com/user-attachments/assets/04803285-4502-4e8e-bd9b-fa3814377c19" />
 
-Se debería ver esto (Broskios es el nombre de un desarrollador, deberia aparecer el nombre de usuario de quien se conecte a Luno conectado a tu servidor)
+Se debería ver esto <img width="1108" height="564" alt="image" src="https://github.com/user-attachments/assets/2b8634b4-1438-4ad6-9575-43d16968d748" />
+ (Broskios es el nombre de un desarrollador, deberia aparecer el nombre de usuario de quien se conecte a Luno conectado a tu servidor)
 
 Usuario:
 
