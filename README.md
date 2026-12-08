@@ -1,4 +1,4 @@
-Descarga Luno.html y ábrelo, deberías notar fallos de conexión. Se va a explicar como poder usar el programa:
+Descarga Luno.html y ábrelo, deberías notar fallos de conexión. Se va a explicar como poder usar la pagina:
 Para este proceso, se requiere Tailscale, para descargarlo visita: https://tailscale.com/download tambien se requiere Node.js (si eres el host), para descargarlo visita https://nodejs.org/es/download descarga el .msi para windows.
 
 HOST:
@@ -10,6 +10,21 @@ Felicidades! has terminado la etapa de Tailscale!, Ahora se va a configurar node
 
 Asegúrate de tener "servidor-luno.js" en la misma carpeta que "luno.html".
 
-Abre Node.js<img width="444" height="564" alt="image" src="https://github.com/user-attachments/assets/27e20bd3-561e-4555-8a66-2a96bb021fe7" />
+Abre Node.js <img width="444" height="564" alt="image" src="https://github.com/user-attachments/assets/27e20bd3-561e-4555-8a66-2a96bb021fe7" />
 
-Verás una ventana de CMD<img width="1108" height="622" alt="image" src="https://github.com/user-attachments/assets/7ecba37b-f812-441b-88b9-a497cd647669" />
+Verás una ventana de CMD <img width="1108" height="622" alt="image" src="https://github.com/user-attachments/assets/7ecba37b-f812-441b-88b9-a497cd647669" />
+
+Abre "luno.html" y ve a la sección del satelite <img width="1952" height="953" alt="image" src="https://github.com/user-attachments/assets/503f2384-bf23-49d9-95c0-f172d8fe7197" />
+
+Selecciona la guía <img width="420" height="424" alt="image" src="https://github.com/user-attachments/assets/66424885-6c3d-4559-ae33-52f86a4262f5" />
+
+Haz click a "copiar código del servidor" <img width="660" height="682" alt="image" src="https://github.com/user-attachments/assets/b4429daa-7be3-4e8e-bb95-7c8410ff7bd6" />
+
+Pega ese codigo en Node.js, puede aparecer esto: <img width="1100" height="624" alt="image" src="https://github.com/user-attachments/assets/81480a98-e02b-47dc-80d1-08dd949812ec" />
+Si aparece, dale a "pegar de todas formas"
+
+Se deberia empezar a ejecutar un monton de codigo <img width="1108" height="624" alt="image" src="https://github.com/user-attachments/assets/e373fb83-5326-408a-b74c-314266cda482" />
+
+Si se queda atascado en esta pagina, solo presiona "enter" <img width="1114" height="628" alt="image" src="https://github.com/user-attachments/assets/04803285-4502-4e8e-bd9b-fa3814377c19" />
+
+Se debería ver esto (Broskios es el nombre de un desarrollador, deberia aparecer el nombre de usuario de quien se conecte a Luno conectado a tu servidor)
