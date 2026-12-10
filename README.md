@@ -1,3 +1,5 @@
+Luno es un proyecto creado por @koalsito123 @A_Boiren_Le_Gusta_La_Tech y @Rex_la_papita_verde
+
 Descarga Luno.html y ábrelo, deberías notar fallos de conexión. Se va a explicar como poder usar la pagina:
 Para este proceso, se requiere Tailscale, para descargarlo visita: https://tailscale.com/download tambien se requiere Node.js (si eres el host), para descargarlo visita https://nodejs.org/es/download descarga el .msi para windows.
 
