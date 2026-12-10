@@ -42,7 +42,8 @@ Crea tu usuario, haz click en "añadir amigo" <img width="364" height="332" alt=
 
 
 
-Pon el Codigo de usuario (LN-XXXXXX) De La persona y enviale la solicitud dandole click a "enviar solicitud" <img width="426" height="346" alt="image" src="https://github.com/user-attachments/assets/1ac31a08-0929-4c5b-af55-afc23478d8e0" />
+Pon el Codigo de usuario (LN-XXXXXX) De La persona y enviale la solicitud dandole click a "enviar solicitud" <img width="418" height="348" alt="image" src="https://github.com/user-attachments/assets/f372a6e4-3182-41cb-8154-7a1403485c5b" />
+
 
 La otra persona acepta tu solicitud.
 
