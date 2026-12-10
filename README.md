@@ -38,7 +38,8 @@ Acepta la invitación de Tailscale.
 
 Cuando el HOST haya terminado la configuración, abre "luno.html"
 
-Crea tu usuario, haz click en "añadir amigo" <img width="514" height="456" alt="image" src="https://github.com/user-attachments/assets/9d3bc760-7f21-4ff9-b276-3276eb121ef1" />
+Crea tu usuario, haz click en "añadir amigo" <img width="420" height="344" alt="image" src="https://github.com/user-attachments/assets/347d6fd9-ee52-45bd-9502-fd1cf491cf47" />
+
 
 Pon el Codigo de usuario (LN-XXXXXX) De La persona y enviale la solicitud dandole click a "enviar solicitud" <img width="426" height="346" alt="image" src="https://github.com/user-attachments/assets/1ac31a08-0929-4c5b-af55-afc23478d8e0" />
 
