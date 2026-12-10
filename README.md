@@ -25,7 +25,7 @@ Haz click a "copiar código del servidor" <img width="654" height="670" alt="ima
 Pega ese codigo en Node.js, puede aparecer esto: <img width="1100" height="624" alt="image" src="https://github.com/user-attachments/assets/81480a98-e02b-47dc-80d1-08dd949812ec" />
 Si aparece, dale a "pegar de todas formas"
 
-Se deberia empezar a ejecutar el codigo de servidor a alta velocidad, <img width="1108" height="624" alt="image" src="https://github.com/user-attachments/assets/e373fb83-5326-408a-b74c-314266cda482" />
+Se deberia empezar a ejecutar el codigo del servidor a alta velocidad, <img width="1108" height="624" alt="image" src="https://github.com/user-attachments/assets/e373fb83-5326-408a-b74c-314266cda482" />
 
 Si se queda atascado aquí, solo presiona "enter" <img width="1114" height="628" alt="image" src="https://github.com/user-attachments/assets/04803285-4502-4e8e-bd9b-fa3814377c19" />
 
